@@ -1,2 +1,6 @@
+
 scapy==2.8.0
 pytest==9.2.0
+streamlit==1.68.0
+pandas
+plotly
